@@ -1,0 +1,34 @@
+{
+    "name": "Pinatamasters",
+    "references": [
+        "Modules.Analytics",
+        "Modules.AppsFlyer",
+        "Modules.DOTween",
+        "Modules.General",
+        "Modules.General.Obsolete",
+        "Modules.Haptic",
+        "Modules.Legacy",
+        "Modules.Notification",
+        "Modules.Notification.Obsolete",
+        "Modules.PromoFetch",
+        "Modules.Spine",
+        "Modules.Utilities",
+        "Unity.TextMeshPro",
+        "Modules.Hive",
+        "TTLitJson"
+    ],
+    "includePlatforms": [
+        "Android",
+        "Editor",
+        "iOS",
+        "WebGL"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

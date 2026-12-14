@@ -1,0 +1,57 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Backup folders
+_backup_*/
+/Backup/
+
+# IDE / editor files
+.idea/
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Unity crash reports
+sysinfo.txt
+*.stackdump
+
+# WorkBuddy workspace data
+.workbuddy/
+
+# Packaging results
+*[Ii]nstall/
+
+# Plastic SCM windows
+*.ignore
+.merge*\.etadata
+
+# Extreme Inspectors
+UnityImporter/**
+
+# Temp files from various tools
+*.tmp
+~$*
