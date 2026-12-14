@@ -1,13 +1,13 @@
-ui.dialog.you_earned,险关战利品！
+ui.dialog.you_earned,重关战利品！
 ui.dialog.collect_double,双倍收取
 ui.dialog.collect,收取战利品
-ui.dialog.power,破匣之力
+ui.dialog.power,破关之力
 ui.dialog.ammo,弹药
-ui.dialog.tap_to_start,踏入险关
+ui.dialog.tap_to_start,踏入逐光之关
 ui.dialog.offline_reward,+{0}% 离线奖励
 ui.dialog.speed,+{0}% 速度
-ui.dialog.bonus_coins,+{0}% 险关金币
-ui.dialog.unlock,破封
+ui.dialog.bonus_coins,+{0}% 重关金币
+ui.dialog.unlock,解锁
 ui.dialog.choose,选择
 ui.settings.terms_and_privacy,条款与隐私
 ui.settings.soundon,声音：打开
@@ -16,7 +16,7 @@ ui.settings.soundoff,声音：关闭
 ui.settings.vibrationoff,振动：关闭
 ui.settings.musicon,音乐：打开
 ui.settings.musicoff,音乐：关闭
-ui.settings.header,险关设置
+ui.settings.header,逐光设置
 ui.removeads,去除所有广告
 ui.dialog.doublecoins,赚取 2 倍游戏币
 ui.dialog.doubleincome,2 倍奖励
@@ -28,12 +28,12 @@ ui.dailygift.header,每日礼品
 ui.offlineearnings.header,获取离线收益！
 ui.dialog.noads.oops,糟糕！
 ui.dialog.noads.adsproblem,无广告
-ui.dialog.nointernet,险境断联
+ui.dialog.nointernet,网络断联
 ui.dialog.language,简体中文
 ui.dialog.doubleloot,让你的游戏币战利品加倍！
 localnotification.dailygift,每日礼品等你领取！拿着吧！
 localnotification.offlinereward,现在可以获得最大数额的离线游戏币！
-ui.dialog.somethingwrong,险境异变
+ui.dialog.somethingwrong,系统异变
 ui.dialog.ok,确定
 ui.dialog.needcoins,需要游戏币？
 ui.dialog.bestvalue,物超所值
@@ -45,9 +45,9 @@ ui.dialog.dayupper,第 {0} 日
 ui.dialog.daylower,第 {0} 日
 ui.dialog.claimed,已领取
 ui.dialog.claim,领取
-ui.dialog.start,闯关
+ui.dialog.start,逐光
 ui.dialog.today,今天
-ui.dialog.rateus,为踏险勇闯千关评分！
+ui.dialog.rateus,为踏破层关逐光评分！
 ui.dialog.likeourgame,喜欢踏险勇闯千关？
 ui.dialog.ratebutton,评分！
 ui.dialog.liketoget.desc,{0} 想要免费获 {1}%tag_line%取特殊的奖励！
