@@ -129,10 +129,8 @@ namespace PinataMasters
             buttonSubscription.onClick.AddListener(OnClickSubscription);
             buttonMiniBank.onClick.AddListener(ShowMiniBank);
 
-            #if DEBUG_TARGET
-            buttonDebugMenu.gameObject.SetActive(true);
-            buttonDebugMenu.onClick.AddListener(() => UIDebugMenu.Prefab.Instance.Show());
-            #endif
+            // 调试菜单按钮已按需求删除（红框按钮）：
+            // 主界面不再出现任何调试入口，也不再有任何调试弹窗。
             RefreshCoinText();
             RefreshGemText();
 

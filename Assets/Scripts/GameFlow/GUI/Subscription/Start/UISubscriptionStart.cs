@@ -265,13 +265,15 @@ namespace PinataMasters
 
         private void PrivacyPolicy()
         {
-            Application.OpenURL(PRIVACY_POLICY);
+            // 站外链接已移除：订阅弹窗整体下线，且绝不允许跳出到外部平台。
+            Debug.Log("[订阅] 隐私政策链接已禁用（不跳出平台）");
         }
 
 
         private void TermsOfUse()
         {
-            Application.OpenURL(TERMS_OF_USE);
+            // 站外链接已移除：订阅弹窗整体下线，且绝不允许跳出到外部平台。
+            Debug.Log("[订阅] 使用条款链接已禁用（不跳出平台）");
         }
 
 

@@ -66,16 +66,11 @@ namespace PinataMasters
 
         private void Rate()
         {
-            if (Application.internetReachability == NetworkReachability.NotReachable)
-            {
-                UIInfo.Prefab.Instance.Show(UIInfo.Type.NoInternet);
-            }
-            else
-            {
-                Application.OpenURL(RateUs.RateUsURL);
-                RateUs.SetAsRated();
-                Hide();
-            }
+            // 评分跳转已移除：不再打开应用商店/任何外部链接。
+            // 评分弹窗本身也已永久关闭（RateUs.CanShowFirstPopUp 恒为 false），
+            // 这里只做关闭处理，保证任何情况下都不会跳出平台。
+            RateUs.SetAsRated();
+            Hide();
         }
 
 

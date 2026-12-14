@@ -101,22 +101,10 @@ namespace PinataMasters
 
         public static bool CheckForAvailable(out LLPromoFetcherUnit data)
         {
+            // 社交/跨游戏推广弹窗已按需求彻底关闭：
+            // 该弹窗会引导用户离开当前平台（Instagram / 其他游戏商店页），
+            // 这里始终返回 false，任何情况下都不再弹出。
             data = new LLPromoFetcherUnit();
-
-            if (Application.internetReachability == NetworkReachability.NotReachable)
-            {
-                return false;
-            }
-
-            if (IsAvailableToPropose())
-            {
-                data = LLPromoFetchManager.PromoFetcherActiveUnit();
-#if UNITY_EDITOR
-                data.promoURL = "https://www.instagram.com";
-#endif
-                return !string.IsNullOrEmpty(data.promoURL);
-            }
-
             return false;
         }
 

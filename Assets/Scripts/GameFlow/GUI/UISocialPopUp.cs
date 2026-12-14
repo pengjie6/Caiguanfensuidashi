@@ -106,6 +106,9 @@ namespace PinataMasters
 
         private void ClaimBonus()
         {
+            // 外链跳转已移除：该弹窗不再打开任何站外地址。
+            // 弹窗本身也已关闭（SocialController.CheckForAvailable 恒为 false），
+            // 这里保留领奖逻辑但绝不跳转。
             if (Application.internetReachability == NetworkReachability.NotReachable)
             {
                 UIInfo.Prefab.Instance.Show(UIInfo.Type.NoInternet);
@@ -114,7 +117,6 @@ namespace PinataMasters
             {
                 Player.AddCoins((uint)SocialController.GetCurrentCoins());
                 SocialController.TakeBonus();
-                Application.OpenURL(urlLink);
             }
 
             Hide();
