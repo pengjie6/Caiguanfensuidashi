@@ -4658,7 +4658,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 军械师！
+  m_Text: 光械师！
 --- !u!1 &1708365087793894
 GameObject:
   m_ObjectHideFlags: 0
@@ -4814,7 +4814,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 使用狂暴武器！
+  m_Text: 使用霓能武器！
 --- !u!1 &1728365664826724
 GameObject:
   m_ObjectHideFlags: 0
@@ -5779,7 +5779,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 击碎险关之匣！收集金币！
+  m_Text: 击碎重关之匣！收集金币！
 --- !u!1 &1886469346480930
 GameObject:
   m_ObjectHideFlags: 0

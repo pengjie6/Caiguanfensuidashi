@@ -79,7 +79,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: 险关已破！
+  m_Text: 重关已破！
 --- !u!114 &114335042188692434
 MonoBehaviour:
   m_ObjectHideFlags: 0

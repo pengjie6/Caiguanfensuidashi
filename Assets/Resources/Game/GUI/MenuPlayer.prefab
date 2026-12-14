@@ -16147,7 +16147,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: '<color=#ffffffff>重设险关</color>
+  m_Text: '<color=#ffffffff>重设关卡</color>
 
     to get
 
@@ -39334,7 +39334,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: '<color=#ffffffff>到达第 25 险关</color>
+  m_Text: '<color=#ffffffff>到达第 25 重关</color>
 
     to get
 

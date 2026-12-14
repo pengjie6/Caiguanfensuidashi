@@ -14543,7 +14543,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 舍弃所有险关、破匣器、升级与金币，赢取魂晶？
+  m_Text: 舍弃所有重关、碎关器、升级与金币，赢取光核？
 --- !u!114 &114127117976374772
 MonoBehaviour:
   m_ObjectHideFlags: 0
