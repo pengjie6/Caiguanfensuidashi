@@ -13,6 +13,9 @@
 _backup_*/
 /Backup/
 
+# Build outputs (抖音小游戏构建产物)
+/tt-minigame/
+
 # IDE / editor files
 .idea/
 .vs/
