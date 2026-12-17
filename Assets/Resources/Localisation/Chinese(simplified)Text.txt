@@ -3,7 +3,7 @@ ui.dialog.collect_double,双倍收取
 ui.dialog.collect,收取战利品
 ui.dialog.power,破关之力
 ui.dialog.ammo,弹药
-ui.dialog.tap_to_start,踏入逐光之关
+ui.dialog.tap_to_start,踏入觅踪难关
 ui.dialog.offline_reward,+{0}% 离线奖励
 ui.dialog.speed,+{0}% 速度
 ui.dialog.bonus_coins,+{0}% 重关金币
@@ -16,7 +16,7 @@ ui.settings.soundoff,声音：关闭
 ui.settings.vibrationoff,振动：关闭
 ui.settings.musicon,音乐：打开
 ui.settings.musicoff,音乐：关闭
-ui.settings.header,逐光设置
+ui.settings.header,觅踪设置
 ui.removeads,去除所有广告
 ui.dialog.doublecoins,赚取 2 倍游戏币
 ui.dialog.doubleincome,2 倍奖励
@@ -45,10 +45,10 @@ ui.dialog.dayupper,第 {0} 日
 ui.dialog.daylower,第 {0} 日
 ui.dialog.claimed,已领取
 ui.dialog.claim,领取
-ui.dialog.start,逐光
+ui.dialog.start,开启觅踪
 ui.dialog.today,今天
-ui.dialog.rateus,为踏破层关逐光评分！
-ui.dialog.likeourgame,喜欢踏险勇闯千关？
+ui.dialog.rateus,为觅踪踏破难关评分！
+ui.dialog.likeourgame,喜欢觅踪踏破难关？
 ui.dialog.ratebutton,评分！
 ui.dialog.liketoget.desc,{0} 想要免费获 {1}%tag_line%取特殊的奖励！
 ui.dialog.liketoget.button,点赞
