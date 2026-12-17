@@ -80,6 +80,7 @@ SpriteAtlas:
     - 7b321059d23664c3386964badf829145: 21300000
     - d2ea9a9936489409099f339b0088a1c7: 21300000
     - a241efb9b5e8e4191914328ea1cbaca8: 21300000
+    - a7f3c2e9b4d84e6f9a1c5d7e2b8f4031: 21300000
     - 114b741ab313945d8849f84637042212: 21300000
     - 2dc03d4a74e1a4485ba90fa1db519a81: 21300000
     - 4da01c8a001234096a29a4ed3ca548c6: 21300000
@@ -142,6 +143,7 @@ SpriteAtlas:
   - {fileID: 21300000, guid: 7b321059d23664c3386964badf829145, type: 3}
   - {fileID: 21300000, guid: d2ea9a9936489409099f339b0088a1c7, type: 3}
   - {fileID: 21300000, guid: a241efb9b5e8e4191914328ea1cbaca8, type: 3}
+  - {fileID: 21300000, guid: a7f3c2e9b4d84e6f9a1c5d7e2b8f4031, type: 3}
   - {fileID: 21300000, guid: 114b741ab313945d8849f84637042212, type: 3}
   - {fileID: 21300000, guid: 2dc03d4a74e1a4485ba90fa1db519a81, type: 3}
   - {fileID: 21300000, guid: 4da01c8a001234096a29a4ed3ca548c6, type: 3}
@@ -203,6 +205,7 @@ SpriteAtlas:
   - brooklyn_bottom_left
   - junktown_plan3
   - junktown_rocks
+  - jungle_full
   - foreground_junktown_top_right
   - venice_plan3
   - queens_plan4
