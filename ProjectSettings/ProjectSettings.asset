@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: PlaygendaryTest
-  productName: "\u8E0F\u7834\u5C42\u5173\u9010\u5149"
+  productName: "\u89C5\u8E2A\u8E0F\u7834\u96BE\u5173"
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0, g: 0, b: 0, a: 1}
@@ -296,9 +296,9 @@ PlayerSettings:
   - m_BuildTarget: 
     m_Icons:
     - serializedVersion: 2
-      m_Icon: {fileID: 2800000, guid: f92eef5b97f8d427d8ff761cf22c4df9, type: 3}
-      m_Width: 128
-      m_Height: 128
+      m_Icon: {fileID: 2800000, guid: 60fedad8cc35472e9f4b339c8940b236, type: 3}
+      m_Width: 512
+      m_Height: 512
       m_Kind: 0
   m_BuildTargetPlatformIcons:
   - m_BuildTarget: iPhone
