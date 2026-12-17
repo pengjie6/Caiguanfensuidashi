@@ -66,16 +66,10 @@ namespace PinataMasters
 
         private void Rate()
         {
-            if (Application.internetReachability == NetworkReachability.NotReachable)
-            {
-                UIInfo.Prefab.Instance.Show(UIInfo.Type.NoInternet);
-            }
-            else
-            {
-                Application.OpenURL(RateUs.RateUsURL);
-                RateUs.SetAsRated();
-                Hide();
-            }
+            // 已按需求移除对外跳转（原先会 Application.OpenURL 到 Google Play / App Store 商店页）：
+            // 点击评分只关闭弹窗，不离开抖音环境。
+            Debug.Log("[评分] 外部商店跳转已移除，仅关闭弹窗");
+            Hide();
         }
 
 

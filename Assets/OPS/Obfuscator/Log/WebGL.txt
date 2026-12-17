@@ -355,7 +355,7 @@
   - AdManager
 
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found 215 Prefabs.
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found 8081 Components in the prefabs.
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found 8065 Components in the prefabs.
 [Info][OPS.OBF][OnAnalyse_Component_Prefabs] Process component Analyse Unity Event Component
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in FX_character_unlock of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in FX_character_unlock of type PinataMasters.ParticleEffect
@@ -6123,22 +6123,6 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Buttons of type PinataMasters.TweenAnchorPosition
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Buttons of type PinataMasters.TweenAnchorPosition
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Buttons of type PinataMasters.ShowHideTweens
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonDiamond of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonDiamond of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonDiamond of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonDiamond of type PinataMasters.MultiImageButton
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonDiamond of type UnityEngine.UI.Button
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonDiamond of type UnityEngine.Animator
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonDiamond of type PinataMasters.ButtonEffect
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonDiamond of type PinataMasters.ButtonSound
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonDiamond of type PinataMasters.ButtonVibration
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonDiamond of type PinataMasters.TutorialUpgradeCancel
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Image of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Image of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Image of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in FX_DM_sparkle of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in FX_DM_sparkle of type UnityEngine.ParticleSystem
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in FX_DM_sparkle of type UnityEngine.ParticleSystemRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonSkins of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonSkins of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonSkins of type UnityEngine.UI.Image
@@ -8433,10 +8417,10 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in coil  of type UnityEngine.ParticleSystem
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in coil  of type UnityEngine.ParticleSystemRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in FX_Finish_Confetti_idle of type UnityEngine.Transform
-[Warning][OPS.OBF][OnAnalyse_Component_Prefabs] Failed to process current iterated Component at index 8057 with Exception: System.NullReferenceException: Object reference not set to an instance of an object
+[Warning][OPS.OBF][OnAnalyse_Component_Prefabs] Failed to process current iterated Component at index 8041 with Exception: System.NullReferenceException: Object reference not set to an instance of an object
   at OPS.Obfuscator.Editor.Project.PreBuild.Pipeline.Component.AnalyseUnityEventComponent.OnAnalyse_Component (UnityEngine.Component _Component) [0x00005] in <5edc524d3bde41118dc54f741e49f52f>:0 
   at OPS.Obfuscator.Editor.Project.PreBuild.Pipeline.PreBuildPipeline.Process_Component_Analyse_And_Manipulate (System.Collections.Generic.List`1[T] _ComponentList) [0x00086] in <5edc524d3bde41118dc54f741e49f52f>:0 
-[Warning][OPS.OBF][OnAnalyse_Component_Prefabs] Failed to process current iterated Component at index 8058 with Exception: System.NullReferenceException: Object reference not set to an instance of an object
+[Warning][OPS.OBF][OnAnalyse_Component_Prefabs] Failed to process current iterated Component at index 8042 with Exception: System.NullReferenceException: Object reference not set to an instance of an object
   at OPS.Obfuscator.Editor.Project.PreBuild.Pipeline.Component.AnalyseUnityEventComponent.OnAnalyse_Component (UnityEngine.Component _Component) [0x00005] in <5edc524d3bde41118dc54f741e49f52f>:0 
   at OPS.Obfuscator.Editor.Project.PreBuild.Pipeline.PreBuildPipeline.Process_Component_Analyse_And_Manipulate (System.Collections.Generic.List`1[T] _ComponentList) [0x00086] in <5edc524d3bde41118dc54f741e49f52f>:0 
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Confetti of type UnityEngine.Transform
@@ -14121,38 +14105,6 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference PinataMasters.ShowHideTweens for Buttons
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for Buttons (1):
   - PinataMasters.ShowHideTweens
-
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference UnityEngine.UI.Image for ButtonDiamond
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for ButtonDiamond (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference PinataMasters.MultiImageButton for ButtonDiamond
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for ButtonDiamond (1):
-  - PinataMasters.MultiImageButton
-
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference UnityEngine.UI.Button for ButtonDiamond
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for ButtonDiamond (1):
-  - UnityEngine.UI.Button
-
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference PinataMasters.ButtonEffect for ButtonDiamond
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for ButtonDiamond (1):
-  - PinataMasters.ButtonEffect
-
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference PinataMasters.ButtonSound for ButtonDiamond
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for ButtonDiamond (1):
-  - PinataMasters.ButtonSound
-
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference PinataMasters.ButtonVibration for ButtonDiamond
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for ButtonDiamond (1):
-  - PinataMasters.ButtonVibration
-
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference PinataMasters.TutorialUpgradeCancel for ButtonDiamond
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for ButtonDiamond (1):
-  - PinataMasters.TutorialUpgradeCancel
-
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference UnityEngine.UI.Image for Image
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for Image (1):
-  - UnityEngine.UI.Image
 
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference UnityEngine.UI.Image for ButtonSkins
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for ButtonSkins (1):

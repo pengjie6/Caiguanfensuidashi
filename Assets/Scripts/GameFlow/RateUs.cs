@@ -11,13 +11,6 @@ namespace PinataMasters
 
         private const string WAS_RATED = "was_rated";
 
-#if UNITY_IOS
-        private const string RATEUS_URL = "https://itunes.apple.com/app/id1438090112";
-#elif UNITY_ANDROID
-        private const string RATEUS_URL = "https://play.google.com/store/apps/details?id=com.playgendary.pinatamasters";
-#else
-        private const string RATEUS_URL = "https://play.google.com/store/apps/details?id=com.playgendary.pinatamasters";
-#endif
         private const uint levelSpanForShowing = 5;
 
         private static bool allowShowing;
@@ -31,7 +24,8 @@ namespace PinataMasters
 
         #region Properties
 
-        public static string RateUsURL { get { return RATEUS_URL; } }
+        // 已按需求移除所有外部商店链接（Google Play / App Store），不再保留任何外跳地址
+        public static string RateUsURL { get { return string.Empty; } }
 
 
         public static bool WasRated
@@ -81,22 +75,15 @@ namespace PinataMasters
 
         public static void ShowNativeOrPinataPopUp()
         {
-            if (LLRatePopupManager.IsAvalaiblePopUp)
-            {
-                LLRatePopupManager.ShowPopUp();
-                SetAsShowed();
-            }
-            else
-            {
-                UIRateUs.Prefab.Instance.Show();
-            }
+            // 评分弹窗（含 iOS 原生评分弹窗与 UIRateUs）已按需求全部移除：任何入口都不再展示
+            UnityEngine.Debug.Log("[评分] 弹窗已移除，忽略 ShowNativeOrPinataPopUp");
         }
 
 
         public static void ShowNativePopUp()
         {
-            UIRateUs.Prefab.Instance.Show();
-            allowShowing = false;
+            // 评分弹窗已按需求全部移除：任何入口都不再展示
+            UnityEngine.Debug.Log("[评分] 弹窗已移除，忽略 ShowNativePopUp");
         }
 
 

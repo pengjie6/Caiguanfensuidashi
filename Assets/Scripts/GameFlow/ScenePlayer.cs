@@ -58,29 +58,8 @@ namespace PinataMasters
                 return;
             }
 
-            if (RateUs.CanShowFirstPopUp(Player.Level))
-            {
-                RateUs.ShowNativePopUp();
-                return;
-            }
-
-            if (RateUs.CanShowFollowingPopUp(Player.Level))
-            {
-                if (!RateUs.WasRated)
-                {
-                    RateUs.ShowNativeOrPinataPopUp();
-                }
-
-                return;
-            }
-
-
-            LLPromoFetcherUnit unit;
-
-            if (SocialController.CheckForAvailable(out unit))
-            {
-                UISocialPopUp.Prefab.Instance.Show(unit);
-            }
+            // 评分弹窗（RateUs）与社交推广弹窗（UISocialPopUp，点击会跳到 Instagram/Facebook 等外部平台）
+            // 已按需求全部移除：主菜单弹出时不再触发任何弹窗，也不会跳转抖音以外的任何平台。
         }
 
 

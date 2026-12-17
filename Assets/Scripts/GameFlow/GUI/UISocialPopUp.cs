@@ -114,7 +114,8 @@ namespace PinataMasters
             {
                 Player.AddCoins((uint)SocialController.GetCurrentCoins());
                 SocialController.TakeBonus();
-                Application.OpenURL(urlLink);
+                // 已按需求移除对外跳转（原先这里会 Application.OpenURL 到 Instagram/Facebook 等外部平台）
+                Debug.Log("[社交弹窗] 外部链接跳转已移除，仅发放金币");
             }
 
             Hide();

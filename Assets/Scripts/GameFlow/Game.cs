@@ -154,22 +154,9 @@ namespace PinataMasters
             
             StartCoroutine(SilentLoadResources());
 
-            if (!UISubscriptionStart.WasShowed)
-            {
-                if (IAPs.IsTrialSubscriptionAvailable && !IAPs.IsNoSubscriptionActive)
-                {
-                    UISubscriptionStart.Prefab.Instance.Show((_) => StartGame());
-                }
-                else
-                {
-                    UISubscriptionStart.WasShowed = true;
-                    StartGame();
-                }
-            }
-            else
-            {
-                StartGame();
-            }
+            // 启动订阅弹窗（DialogSubscriptionStart）已按需求移除：
+            // 不再弹出任何订阅界面，直接进入游戏流程。
+            StartGame();
                             
             loaderScreen.Hide();
         }

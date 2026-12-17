@@ -50,12 +50,6 @@ namespace PinataMasters
         [SerializeField]
         private Button buttonDebugMenu = null;
         [SerializeField]
-        private Button buttonSubscription = null;
-        [SerializeField]
-        private MultiImageButton multiImageButtonSubscription = null;
-        [SerializeField]
-        private ParticleSystem effectButtonSubscription = null;
-        [SerializeField]
         private Text textCoins = null;
         [SerializeField]
         private TextCounterEffect textGems = null;
@@ -126,13 +120,10 @@ namespace PinataMasters
             bottomPanelTransform.anchorMin = new Vector2(bottomPanelTransform.anchorMin.x, bottomPanelTransform.anchorMin.y);
 
             buttonClose.onClick.AddListener(OnClickClose);
-            buttonSubscription.onClick.AddListener(OnClickSubscription);
             buttonMiniBank.onClick.AddListener(ShowMiniBank);
 
-            #if DEBUG_TARGET
-            buttonDebugMenu.gameObject.SetActive(true);
-            buttonDebugMenu.onClick.AddListener(() => UIDebugMenu.Prefab.Instance.Show());
-            #endif
+            // 调试菜单按钮（☰）已按需求从界面移除：始终隐藏，且不再绑定任何点击事件
+            buttonDebugMenu.gameObject.SetActive(false);
             RefreshCoinText();
             RefreshGemText();
 
@@ -167,8 +158,6 @@ namespace PinataMasters
 
         public override void Show(Action<UnitResult> onHided = null, Action onShowed = null)
         {
-            SetSubscriptionButtonState();
-
             bottomPanel.gameObject.SetActive(TutorialManager.Instance.IsUpgradeAbilityTutorialCanStart || TutorialManager.Instance.IsUpgradeAbilityTutorialPassed);
 
             base.Show(onHided, onShowed);
@@ -259,12 +248,6 @@ namespace PinataMasters
         }
 
 
-        private void OnClickSubscription()
-        {
-            if (!IAPs.IsSubscriptionActive && !IAPs.IsNoSubscriptionActive) OnSubscriptionClick();
-        }
-
-
         private void RefreshCoinText()
         {
             textCoins.text = Player.Coins.ToShortFormat();
@@ -348,15 +331,6 @@ namespace PinataMasters
         }
 
 
-        private void SetSubscriptionButtonState()
-        {
-            bool isSubscriptionActive = (IAPs.IsSubscriptionActive || IAPs.IsNoSubscriptionActive);
-            buttonSubscription.enabled = !isSubscriptionActive;
-            multiImageButtonSubscription.Interactable(!isSubscriptionActive);
-            effectButtonSubscription.gameObject.SetActive(!isSubscriptionActive);
-        }
-
-
         private void Refresh()
         {
             bottomPanel.gameObject.SetActive(TutorialManager.Instance.IsUpgradeAbilityTutorialCanStart || TutorialManager.Instance.IsUpgradeAbilityTutorialPassed);
@@ -386,11 +360,6 @@ namespace PinataMasters
         
         private bool StoreManager_PurchaseComplete(IPurchaseItemResult result)
         {
-            if (result.IsSucceeded)
-            {
-                SetSubscriptionButtonState();
-            }
-
             return false;
         }
 

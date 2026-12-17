@@ -44,8 +44,8 @@ namespace PinataMasters
         private const string PRICE_LABEL = "Then {0} per week.";
         private const string SUBSCRIPTION_DISCRIPTION = "Weekly Premium automatically renews for {0} per week after the 3-day free trial. Payment will be charged to your {1} account at the end of the trial period of purchase. The subscription automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours prior to the end of the current period. You can manage and turn off auto-renewal of the subscription by going to your account settings on the {2} after purchase. Any unused portion of a free trial period will be forfeited when the user purchases a subscription to that publication, where applicable. \n\n";
 
-        private const string PRIVACY_POLICY = "https://aigames.ae/policy#h.hn0lb3lfd0ij";
-        private const string TERMS_OF_USE = "https://aigames.ae/policy#h.v7mztoso1wgw";
+        private const string PRIVACY_POLICY = "";
+        private const string TERMS_OF_USE = "";
 
         private string SUBSCRIPTION_PANEL_DESC;
 
@@ -265,13 +265,15 @@ namespace PinataMasters
 
         private void PrivacyPolicy()
         {
-            Application.OpenURL(PRIVACY_POLICY);
+            // 已按需求移除对外跳转（原先会 Application.OpenURL 到 aigames.ae 隐私政策页面）
+            Debug.Log("[订阅] 隐私政策外链跳转已移除");
         }
 
 
         private void TermsOfUse()
         {
-            Application.OpenURL(TERMS_OF_USE);
+            // 已按需求移除对外跳转（原先会 Application.OpenURL 到 aigames.ae 使用条款页面）
+            Debug.Log("[订阅] 使用条款外链跳转已移除");
         }
 
 

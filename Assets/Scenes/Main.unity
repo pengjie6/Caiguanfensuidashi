@@ -773,6 +773,12 @@ PrefabInstance:
       propertyPath: m_Name
       value: cebianPanel
       objectReference: {fileID: 0}
+    - target: {fileID: 2355152399712804049, guid: 45c5541ea8cbd194f8138524693fa094,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 1b6dc4ef015526b40826b1a103d708ce,
+        type: 3}
     - target: {fileID: 8793823573447025109, guid: 45c5541ea8cbd194f8138524693fa094,
         type: 3}
       propertyPath: m_Pivot.x
@@ -1399,11 +1405,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   adPlatformType: 0
-  AppId: tt1ede686380a0448002
+  AppId: ttcbf8bd4555894e1d07
   videoAdIdList:
-  - 13a9ij4f853g9a1abm
+  - qkqkaigjdcg4275h7s
   interAdIdList:
-  - 267opbvkyti6chi55t
+  - 1qmoquasc9b1c6i23e
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
