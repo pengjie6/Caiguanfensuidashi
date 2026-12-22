@@ -80,7 +80,6 @@ SpriteAtlas:
     - 7b321059d23664c3386964badf829145: 21300000
     - d2ea9a9936489409099f339b0088a1c7: 21300000
     - a241efb9b5e8e4191914328ea1cbaca8: 21300000
-    - a7f3c2e9b4d84e6f9a1c5d7e2b8f4031: 21300000
     - 114b741ab313945d8849f84637042212: 21300000
     - 2dc03d4a74e1a4485ba90fa1db519a81: 21300000
     - 4da01c8a001234096a29a4ed3ca548c6: 21300000
@@ -90,6 +89,7 @@ SpriteAtlas:
     - cf4b6cca48a014d6db2faffd3b2ccc2f: 21300000
     - 46f4eeca2b45748c88c64b13ebeff11d: 21300000
     - b1ff3adb3034245b3aa5de8ce37bf728: 21300000
+    - ae79aa2c41bc398489f2714ca80ceba2: 21300000
     - 8cf0ee4c0a816460c928c1cb5a053bb7: 21300000
     - 5cccef5cb9137414991b527214b1712b: 21300000
     - 789c577ca978f4729bf034921be67e93: 21300000
@@ -143,7 +143,6 @@ SpriteAtlas:
   - {fileID: 21300000, guid: 7b321059d23664c3386964badf829145, type: 3}
   - {fileID: 21300000, guid: d2ea9a9936489409099f339b0088a1c7, type: 3}
   - {fileID: 21300000, guid: a241efb9b5e8e4191914328ea1cbaca8, type: 3}
-  - {fileID: 21300000, guid: a7f3c2e9b4d84e6f9a1c5d7e2b8f4031, type: 3}
   - {fileID: 21300000, guid: 114b741ab313945d8849f84637042212, type: 3}
   - {fileID: 21300000, guid: 2dc03d4a74e1a4485ba90fa1db519a81, type: 3}
   - {fileID: 21300000, guid: 4da01c8a001234096a29a4ed3ca548c6, type: 3}
@@ -153,6 +152,7 @@ SpriteAtlas:
   - {fileID: 21300000, guid: cf4b6cca48a014d6db2faffd3b2ccc2f, type: 3}
   - {fileID: 21300000, guid: 46f4eeca2b45748c88c64b13ebeff11d, type: 3}
   - {fileID: 21300000, guid: b1ff3adb3034245b3aa5de8ce37bf728, type: 3}
+  - {fileID: 21300000, guid: ae79aa2c41bc398489f2714ca80ceba2, type: 3}
   - {fileID: 21300000, guid: 8cf0ee4c0a816460c928c1cb5a053bb7, type: 3}
   - {fileID: 21300000, guid: 5cccef5cb9137414991b527214b1712b, type: 3}
   - {fileID: 21300000, guid: 789c577ca978f4729bf034921be67e93, type: 3}
@@ -205,7 +205,6 @@ SpriteAtlas:
   - brooklyn_bottom_left
   - junktown_plan3
   - junktown_rocks
-  - jungle_full
   - foreground_junktown_top_right
   - venice_plan3
   - queens_plan4
@@ -215,6 +214,7 @@ SpriteAtlas:
   - queens_dark_plan3
   - venice_rocks
   - foreground_china_right_bottom
+  - jungle_full
   - chinatown_fence
   - junktown_plan4
   - venice_water_tile2
